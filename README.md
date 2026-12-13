@@ -40,7 +40,7 @@
 本プライバシーポリシーまたは本アプリに関するお問い合わせは、以下の窓口までご連絡ください。
 
 - アプリ名：記録！ソフトテニス
-- 連絡先メールアドレス：[あなたの連絡先メールアドレスを記入]
+- 連絡先メールアドレス：[yoshiprog.channel@gmail.com]
 
 
 _____________________________________________________________________________________________________________________________________
@@ -83,4 +83,4 @@ We may update this Privacy Policy from time to time to reflect app updates or le
 If you have any questions or requests regarding this Privacy Policy or the App, please contact us at:
 
 - App Name: 記録！ソフトテニス
-- Contact Email: [Insert Your Support Email Address]
+- Contact Email: [yoshiprog.channel@gmail.com]
